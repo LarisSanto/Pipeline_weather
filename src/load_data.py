@@ -27,7 +27,7 @@ def load_weather_data(table_name, df):
     df.to_sql(
         name=table_name,
         con=engine,
-        if_exists='append',
+        if_exists='replace', # <-- ALTERADO AQUI DE 'append' PARA 'replace'
         index=False
     )
     
