@@ -69,29 +69,8 @@ Dados Armazenados no PostgreSQL | Após a execução da DAG, os dados de clima d
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+### Créditos e Referências
+Projeto desenvolvido como estudo prático com base no tutorial/conteúdo da **vbluuiza**, com o objetivo de aplicar na prática conceitos de engenharia de dados, orquestração de pipelines com Apache Airflow e conteinerização com Docker.
 
 
 
