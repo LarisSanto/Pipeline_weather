@@ -1,10 +1,3 @@
-<!-- Capa animada superior -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=2F2F2F&height=120&section=header" alt="Capa animada superior" width="1000" />
-</p> 
-
-
-
 # Pipeline ETL - Dados Meteorológicos de São Paulo.
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -75,9 +68,3 @@ Projeto desenvolvido como estudo prático com base no tutorial/conteúdo da **vb
 
 
 <br>
-<br>
-
-<!-- Capa animada inferior -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=2F2F2F&height=120&section=footer" alt="Capa animada inferior" width="1000" />
-</p>
