@@ -23,7 +23,7 @@ O objetivo principal é orquestrar o fluxo contínuo de dados de forma automatiz
 - Ambiente de Desenvolvimento: GitHub Codespaces / VS Code.
 
 <br>
-
+ 
 ### Arquitetura e Fluxo do Pipeline (ETL).
 
 A pipeline segue uma estrutura modular para garantir a legibilidade e manutenção do código, dividida nas seguintes etapas:
